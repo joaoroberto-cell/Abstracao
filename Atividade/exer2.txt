@@ -1,0 +1,10 @@
+//EXERCICIO 2
+            Aluno aluno = new Aluno();
+
+            aluno.nomeAluno = "João";
+            aluno.matriculaAluno = 4076;
+            aluno.nota1 = 10;
+            aluno.nota2 = 7;
+
+            Console.WriteLine($"A média do aluno {aluno} é {aluno.calcularMedia()}");
+            Console.WriteLine("------------------------");
