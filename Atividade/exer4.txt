@@ -1,0 +1,12 @@
+//EXERCICIO 4
+            Time time = new Time();
+            Jogador jogador1 = new Jogador("Paulo", "Atacante", 20);
+            Jogador jogador2 = new Jogador("Maurício", "Goleiro", 0);
+            Jogador jogador3 = new Jogador("Rogério", "Ponta Direita", 13);
+
+            time.NomeTime = "Corinthians";
+            time.AdicionarJogador(jogador1);
+            time.AdicionarJogador(jogador2);
+            time.AdicionarJogador(jogador3);
+
+            time.ListarJogadores();
